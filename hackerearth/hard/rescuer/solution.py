@@ -5,7 +5,7 @@ def rescuer(arr, target):
     current_sum = 0
     min_len = float('inf')
     
-for right in range(len(arr)):
+    for right in range(len(arr)):
         current_sum += arr[right]
         
         while current_sum >= target:
